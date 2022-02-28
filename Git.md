@@ -39,15 +39,10 @@ _Desenvolvimento paralelo_
 O próprio token será a senha quando solicitado
 
 ### _HandsON_
-``
-``
-``
-``
-``
-$ echo "# devops-handson" >> README.md - Cria um arquivo README;
-$ git init - Inicia um repositório local;
-$ git add README.md - Adiciona o arquivo para a stage;
-$ git commit -m "first commit" - Informa um resumo para finalizar o commit;
-$ git branch -M main - Cria uma branch; 
-$ git remote add origin https://github.com/bramos013/devops-handson.git - Adiciona o repositório remoto;
-$ git push -u origin main - Envia do servidor local para o remoto na nova branch
+`$ echo "# devops-handson"` - Cria um arquivo README;
+<br>`$ git init` - Inicia um repositório local;
+<br>`$ git add README.md` - Adiciona o arquivo para a stage;
+<br>`$ git commit -m "first commit"` - Informa um resumo para finalizar o commit;
+<br>`$ git branch -M main` - Cria uma branch; 
+<br>`$ git remote add origin https://github.com/bramos013/devops-handson.git` - Adiciona o repositório remoto;
+<br>`$ git push -u origin main`  - Envia do servidor local para o remoto na nova branch
