@@ -69,3 +69,22 @@ db01<br>
 <u> _Correção de relação de confiança(Acesso via SSH entre os servidores)_ </u>
 
 Criar dentro da control_node uma chave SSH, com o comando ``$ ssh-keygen``. Copiar a id_rsa.pub e inserir em arquivos de provisionamento para liberar o acesso. Caso já tenha provisionado as VMS, acessar o diretório no qual encontra o arquivo Vagrantfile e rodar   `$ vagrant reload - - provision`. Para verificar se tudo ocorreu certo, basta rodar `$ ansible -m ping all`
+
+### Playbooks
+
+São arquivos de configuração baseado em YAML, com sequência de passos realizados de forma remotamente pelo Ansible
+
+Rodar um playbook
+`$ ansible-playbook nome.yml`
+
+Rodar um playbook sem executar
+`$ ansible-playbook nome.yml –check `
+
+Pratica Don’t repeat yourself(DRY)
+
+<i><u> Teste API: </u></i>
+
+INSERT: `curl -H “Content-Type:application/json” –data @note.json http://api01:8080/api/notes` <br>
+LIST: `curl http://app01:8080/api/notes` <br>
+DELETE: `curl -x DELETE -H “Content-Type:application/json” http://app01:8080/api/notes/1`
+
